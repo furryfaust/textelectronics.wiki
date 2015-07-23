@@ -3,3 +3,10 @@ Please use this page for reference and help. There is a users section as well as
 
 **User Documentation**
 * [[ Getting started ]]
+
+* [[ Components ]]
+    * [[ Input ]]  
+    * [[ Not Gate ]]
+    * [[ And2 Gate ]]
+    * [[ Or2 Gate ]]  
+    * [[ Clock ]] 
