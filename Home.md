@@ -6,7 +6,10 @@ Please use this page for reference and help. There is a users section as well as
 
 * [[ Components ]]
     * [[ Input ]]  
+    * [[ Probe ]]
     * [[ Not Gate ]]
     * [[ And2 Gate ]]
-    * [[ Or2 Gate ]]  
+    * [[ Or2 Gate ]] 
+    * [[ Xor2 Gate ]] 
     * [[ Clock ]] 
+    * [[ Flip Flop ]]
