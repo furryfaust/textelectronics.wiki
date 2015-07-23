@@ -1,0 +1,1 @@
+Grab the workspace files: ```go get github.com/furryfaust/textelectronics```
