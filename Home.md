@@ -1,0 +1,5 @@
+##Welcome to the Text Electronics wiki!
+Please use this page for reference and help. There is a users section as well as a developers section here. Here is a quick and easy table of content:
+
+**User Documentation**
+* [[ Getting started ]]
