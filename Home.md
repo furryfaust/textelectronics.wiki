@@ -3,8 +3,9 @@ Please use this page for reference and help. There is a users section as well as
 
 **User Documentation**
 * [[ Getting started ]]
-
-* [[ Components ]]
+* [[ Wiring ]]
+* **Components**
+    * [[ Introduction ]]
     * [[ Input ]]  
     * [[ Probe ]]
     * [[ Not Gate ]]
@@ -13,3 +14,6 @@ Please use this page for reference and help. There is a users section as well as
     * [[ Xor2 Gate ]] 
     * [[ Clock ]] 
     * [[ Flip Flop ]]
+
+**Developer Documentation**
+* [[Creating a custom component]]
