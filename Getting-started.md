@@ -6,3 +6,22 @@ Let's add our first component. Components are basically a pattern of characters 
 
 ```{A}``` 
 
+Lets run it through Text Electronics: ```$ bin/textelectronics circuit.txt```
+
+```
+----------
+Input ID: A Out: 0
+{A}
+```
+
+The default value of an *input* component is 0 but we can set it:
+
+```
+$ bin/textelectronics circuit.txt A:1
+```
+
+```
+----------
+Input ID: A Out: 1
+{A}
+```
