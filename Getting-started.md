@@ -3,10 +3,11 @@ Add `github.com/furryfaust/textelectronics` to your imports
 
 Grab the package files: `$ go get github.com/furryfaust/textelectronics`
 
-Create a new circuit parser:
+Example usage `circuitparser.go`:
 ```
 import (
     "os"
+    //Import the textelectronics package as variable "te"
     te "github.com/furryfaust/textelectronics"
 )
 
@@ -30,6 +31,8 @@ func main() {
 }
 ```
 
+Build the Go files `$ go build circuitparser.go`
+
 ##Circuit Creating/Simulation
 Create your first circuit: `$ touch circuit.txt`
 
@@ -37,7 +40,7 @@ Let's add our first component. Components are basically a pattern of characters 
 
 `{A}` 
 
-Lets run it through Text Electronics: `$ bin/textelectronics circuit.txt`
+Lets run it through Text Electronics: `$ ./circuitparser circuit.txt`
 
 ```
 ----------
@@ -48,7 +51,7 @@ Input ID: A Out: 0
 The default value of an *input* component is 0 but we can set it:
 
 ```
-$ bin/textelectronics circuit.txt A:1
+$ ./circuitparser circuit.txt A:1
 ```
 
 ```
@@ -64,7 +67,7 @@ Now if we want to do something with the output of the *input* component, we woul
 ```
 
 ```
-$ bin/textelectronics circuit.txt A:1
+$ ./circuitparser circuit.txt A:1
 ```
 
 ```
