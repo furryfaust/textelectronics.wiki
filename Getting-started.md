@@ -1,12 +1,14 @@
-Grab the workspace files: ```$ go get github.com/furryfaust/textelectronics```
+Add `github.com/furryfaust/textelectronics` to your imports
 
-Create your first circuit: ```$ touch circuit.txt```
+Grab the package files: `$ go get github.com/furryfaust/textelectronics`
+
+Create your first circuit: `$ touch circuit.txt`
 
 Let's add our first component. Components are basically a pattern of characters in the x and y axis. Our first component will be an *input* component. A *input* component's pattern is a curly brace, then an id, then a closing curly brace. It allows the user to hard insert a value a component in the circuit.
 
-```{A}``` 
+`{A}` 
 
-Lets run it through Text Electronics: ```$ bin/textelectronics circuit.txt```
+Lets run it through Text Electronics: `$ bin/textelectronics circuit.txt`
 
 ```
 ----------
