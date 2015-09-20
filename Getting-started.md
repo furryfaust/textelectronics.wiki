@@ -3,25 +3,31 @@ Add `github.com/furryfaust/textelectronics` to your imports
 
 Grab the package files: `$ go get github.com/furryfaust/textelectronics`
 
-##Circuit Parser Creation
-Create a new circuit parser
+Create a new circuit parser:
 ```
-package main
-
-import github.com/furryfaust/textelectronics
+import (
+    "os"
+    te "github.com/furryfaust/textelectronics"
+)
 
 func main() {
-    circuit := textelectronics.NewCircuit()
+    // Create new circuit parser
+    circuit := te.NewCircuit()
+
+    //Add in component recognizers
+    circuit.AddRecognizer(te.NewAnd2Recognizer())
+    circuit.AddRecognizer(te.NewInputRecognizer())
+    circuit.AddRecognizer(te.NewProbeRecognizer())
+    circuit.AddRecognizer(te.NewOr2Recognizer())
+    circuit.AddRecognizer(te.NewNotRecognizer())
+    circuit.AddRecognizer(te.NewXor2Recognizer())
+    circuit.AddRecognizer(te.NewClockRecognizer())
+    circuit.AddRecognizer(te.NewFlipFlopRecognizer())
+    circuit.AddRecognizer(te.NewHexaconvRecognizer())
+
+    //Simulate the circuit on the file passed in the arguments
+    circuit.Simulate(os.Args[1])
 }
-```
-
-Now lets add some components that we want the parser to look for
-
-```
-//Two input and gate component
-circuit.AddRecognizer(textelectronics.NewAnd2Recognizer())
-//Input component
-circuit.AddRecognizer(textelectronics.NewInputRecognizer())
 ```
 
 ##Circuit Creating/Simulation
