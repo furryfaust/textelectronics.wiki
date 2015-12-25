@@ -1,37 +1,7 @@
-##Implementation
-Add `github.com/furryfaust/textelectronics` to your imports
-
+##Installing
 Grab the package files: `$ go get github.com/furryfaust/textelectronics`
 
-Example usage `circuitparser.go`:
-```
-import (
-    "os"
-    //Import the textelectronics package as variable "te"
-    te "github.com/furryfaust/textelectronics"
-)
-
-func main() {
-    // Create new circuit parser
-    circuit := te.NewCircuit()
-
-    //Add in component recognizers
-    circuit.AddRecognizer(te.NewAnd2Recognizer())
-    circuit.AddRecognizer(te.NewInputRecognizer())
-    circuit.AddRecognizer(te.NewProbeRecognizer())
-    circuit.AddRecognizer(te.NewOr2Recognizer())
-    circuit.AddRecognizer(te.NewNotRecognizer())
-    circuit.AddRecognizer(te.NewXor2Recognizer())
-    circuit.AddRecognizer(te.NewClockRecognizer())
-    circuit.AddRecognizer(te.NewFlipFlopRecognizer())
-    circuit.AddRecognizer(te.NewHexaconvRecognizer())
-
-    //Simulate the circuit on the file passed in the arguments
-    circuit.Simulate(os.Args[1])
-}
-```
-
-Build the Go files `$ go build circuitparser.go`
+Build text electronics: `$ go build textelectronics.go`
 
 ##Circuit Creating/Simulation
 Create your first circuit: `$ touch circuit.txt`
@@ -40,7 +10,7 @@ Let's add our first component. Components are basically a pattern of characters 
 
 `{A}` 
 
-Lets run it through Text Electronics: `$ ./circuitparser circuit.txt`
+Lets run it through Text Electronics: `$ ./textelectronics circuit.txt`
 
 ```
 ----------
@@ -51,7 +21,7 @@ Input ID: A Out: 0
 The default value of an *input* component is 0 but we can set it:
 
 ```
-$ ./circuitparser circuit.txt A:1
+$ ./textelectronics circuit.txt A:1
 ```
 
 ```
@@ -67,7 +37,7 @@ Now if we want to do something with the output of the *input* component, we woul
 ```
 
 ```
-$ ./circuitparser circuit.txt A:1
+$ ./textelectronics circuit.txt A:1
 ```
 
 ```
