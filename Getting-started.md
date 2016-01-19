@@ -1,5 +1,5 @@
 ##Installing
-You need to have [rthornton128/goncurses](https://github.com/rthornton128/goncurses) installed first.
+_You need to have [rthornton128/goncurses](https://github.com/rthornton128/goncurses) installed first._
 
 Grab the package files: `$ go get github.com/furryfaust/textelectronics`
 
